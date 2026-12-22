@@ -1,0 +1,17 @@
+{
+    "id": "communicator2_server",
+    "version": "1.0.0",
+    "author": "tom",
+    "name": "Communicator 2 server",
+    "dependencies": [
+        {
+            "id": "communicator2",
+            "min": "1.0.0"
+        }
+    ],
+    "minCliVersion": "2.8.0",
+    "minPhpVersion": "8.3.0",
+    "operatingSystems": [],
+    "architectures": [],
+    "description": "Answers communicator2 calls with handlers from packages: many connections at once, file transfers, encryption, and limits on who can use which calls"
+}
